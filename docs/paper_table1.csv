@@ -1,0 +1,7 @@
+model,accuracy,cv_accuracy,up_precision,up_recall,up_f1,roc_auc
+XGBoost,0.5360,0.5075,0.6108,0.5086,0.5550,0.5393
+SVM,0.5189,0.5057,0.5857,0.5279,0.5553,0.5076
+Random Forest,0.5177,0.5024,0.5757,0.5794,0.5775,0.5253
+Logistic Regression,0.5177,0.4914,0.5760,0.5773,0.5766,0.5112
+Always up,0.5690,,,,,
+

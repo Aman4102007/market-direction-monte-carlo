@@ -1,0 +1,28 @@
+{
+  "provider": "Yahoo Finance chart API",
+  "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?period1=1262304000&period2=1793491200&interval=1d",
+  "ticker": "^NSEBANK",
+  "exchange_timezone": "Asia/Kolkata",
+  "instrument_type": "INDEX",
+  "currency": "INR",
+  "requested_start": "2010-01-01",
+  "requested_end_exclusive": "2026-11-01",
+  "price_adjustment": "Yahoo Adj Close; Yahoo OHLC as delivered",
+  "raw_file": "data/^NSEBANK.json",
+  "omitted_null_bar_dates": [
+    "2010-02-06",
+    "2012-01-07",
+    "2012-03-03",
+    "2012-09-08",
+    "2012-11-11",
+    "2014-03-22",
+    "2014-04-24",
+    "2014-10-15",
+    "2015-02-28",
+    "2019-10-27",
+    "2020-11-14",
+    "2025-02-01",
+    "2026-01-15"
+  ],
+  "exclude_gap_samples": true
+}

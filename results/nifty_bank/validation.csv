@@ -1,0 +1,21 @@
+model,fold,accuracy,variant
+Logistic Regression,1,0.5391705069124424,Price only
+Logistic Regression,2,0.533026113671275,Price only
+Logistic Regression,3,0.5038402457757296,Price only
+Logistic Regression,4,0.5407066052227343,Price only
+Random Forest,1,0.5468509984639017,Price only
+Random Forest,2,0.5468509984639017,Price only
+Random Forest,3,0.5360983102918587,Price only
+Random Forest,4,0.5176651305683564,Price only
+XGBoost,1,0.5407066052227343,Price only
+XGBoost,2,0.5238095238095238,Price only
+XGBoost,3,0.5253456221198156,Price only
+XGBoost,4,0.5207373271889401,Price only
+Always up,1,0.5161290322580645,Price only
+Previous direction,1,0.5407066052227343,Price only
+Always up,2,0.5422427035330261,Price only
+Previous direction,2,0.5145929339477726,Price only
+Always up,3,0.5238095238095238,Price only
+Previous direction,3,0.522273425499232,Price only
+Always up,4,0.5422427035330261,Price only
+Previous direction,4,0.5360983102918587,Price only

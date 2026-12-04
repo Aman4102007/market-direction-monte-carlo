@@ -1,0 +1,14 @@
+{
+  "provider": "Yahoo Finance chart API",
+  "url": "https://query2.finance.yahoo.com/v8/finance/chart/USO?period1=1262304000&period2=1793491200&interval=1d",
+  "ticker": "USO",
+  "exchange_timezone": "America/New_York",
+  "instrument_type": "ETF",
+  "currency": "USD",
+  "requested_start": "2010-01-01",
+  "requested_end_exclusive": "2026-11-01",
+  "price_adjustment": "Yahoo Adj Close; Yahoo OHLC as delivered",
+  "raw_file": "data/USO.json",
+  "omitted_null_bar_dates": [],
+  "exclude_gap_samples": false
+}
